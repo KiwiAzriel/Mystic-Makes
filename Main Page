@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystic-Makes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f7f7f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6b6b;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 80vh;
+            background: url('https://source.unsplash.com/1600x900/?fashion,clothes') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        .hero button {
+            background-color: #ff6b6b;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1rem;
+            color: #fff;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #ff4c4c;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            display: block;
+        }
+
+        .product-card h3 {
+            padding: 15px;
+            font-size: 1.2rem;
+        }
+
+        .product-card p {
+            padding: 0 15px 15px;
+            color: #666;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mystic-Makes</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Wear Your Magic</h2>
+        <p>Unique clothing pieces made with love by Mystic-Makes</p>
+        <button onclick="window.location.href='#products'">Shop Now</button>
+    </section>
+
+    <section id="products">
+        <h2 style="text-align:center; margin-bottom:40px;">Our Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://source.unsplash.com/300x300/?hoodie" alt="Product 1">
+                <h3>Cozy Hoodie</h3>
+                <p>Comfortable and stylish hoodie for everyday wear.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/300x300/?tshirt" alt="Product 2">
+                <h3>Classic Tee</h3>
+                <p>Soft cotton t-shirt with Mystic-Makes unique design.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://source.unsplash.com/300x300/?jacket" alt="Product 3">
+                <h3>Street Jacket</h3>
+                <p>Perfect for layering and showing off your style.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 style="text-align:center; margin-bottom:20px;">About Mystic-Makes</h2>
+        <p style="max-width:700px; margin:0 auto; text-align:center;">
+            Mystic-Makes is a clothing brand founded with love by a passionate couple. We aim to create unique, cozy, and magical fashion pieces that inspire confidence and comfort.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align:center; margin-bottom:20px;">Contact Us</h2>
+        <p style="text-align:center;">Email us at <a href="mailto:hello@mystic-makes.com">hello@mystic-makes.com</a></p>
+    </section>
+
+    <footer>
+        &copy; 2025 Mystic-Makes. All rights reserved.
+    </footer>
+
+</body>
+</html>
